@@ -19,9 +19,9 @@ It looks like this:
 
 ```c#
 if (spy is not {})
-	Console.WriteLine("The spy is NULL");
+  Console.WriteLine("The spy is NULL");
 else
-	Console.WriteLine("The spy is NOT NULL");
+  Console.WriteLine("The spy is NOT NULL");
 ```
 
 Here we are negating the actual expression , `spy is {}`
@@ -32,9 +32,9 @@ The other technique, available  in .NET from the very beginning, is the static [
 
 ```c#
 if (Object.ReferenceEquals(spy, null))
-	Console.WriteLine("The spy is NULL");
+  Console.WriteLine("The spy is NULL");
 else
-	Console.WriteLine("The spy is NOT NULL");
+  Console.WriteLine("The spy is NOT NULL");
 ```
 
 ### TLDR
