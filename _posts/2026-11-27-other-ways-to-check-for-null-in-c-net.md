@@ -7,7 +7,7 @@ categories:
     - .NET
 ---
 
-In our previous post, "[Is NULL vs == NULL In C# & .NET]({% post_url 2026-11-26-is-null-vs-null-in-c-net %})", we looked at two ways to check for NULL, with a recommendation for the preferred technique, `is null`.
+In our previous post, "[Is NULL vs == NULL In C# & .NET]({% post_url 2026-11-26-is-null-vs-null-in-c-net %})", we looked at two ways to check for NULL, with a recommendation for the **preferred** technique, `is null`.
 
 In this post, we will look at other ways to test for the same.
 
@@ -25,6 +25,8 @@ else
 ```
 
 Here we are negating the actual expression , `spy is {}`
+
+It certainly is **terser**, but **at what cos**t? Is it **easier to read** and **interpret** than `is null`? Probably not.
 
 ## Reference Equals
 
