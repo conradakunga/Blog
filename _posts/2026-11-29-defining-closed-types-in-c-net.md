@@ -166,6 +166,6 @@ This is how the compiler is able to make that type **guarantee**.
 
 **The `closed` keyword allows you to control which *assemblies* can derive from your base types.**
 
-The code is in my GitHub.
+The code is in my [GitHub](https://github.com/conradakunga/BlogCode/tree/master/2026-11-29%20-%20ClosedHierarchy).
 
 Happy hacking!
