@@ -40,6 +40,12 @@ else
 	Console.WriteLine("The spy is NOT NULL");
 ```
 
+If you want to flip the logic check, negate the experssion using NOT.
+
+```c#
+if (spy is not null)
+```
+
 For both of this, the response is as follows:
 
 ![nullResponse](../images/2026/11/nullResponse.png)
