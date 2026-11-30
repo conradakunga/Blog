@@ -58,7 +58,7 @@ The change here is this line:
 var found = dict.TryGetValue("CIA", out var _);
 ```
 
-The underscore here, `_` ,  is a discard parameter.
+The underscore here, `_` ,  is a [discard parameter.](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/patterns/discards)
 
 It basically means that the API call requires a value to be specified (in this case an [out parameter](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/out)), but **we don't actually care what it is** in our code.
 
