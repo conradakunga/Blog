@@ -20,7 +20,7 @@ dict.Add("Mi5", "Harry Pearce");
 var found = dict.TryGetValue("CIA", out var spy);
 if (found)
 {
-	Console.WriteLine($"The spy we want is {spy}");
+  Console.WriteLine($"The spy we want is {spy}");
 }
 ```
 
@@ -48,7 +48,7 @@ Alternatively, we can leave the code as is, with a **minor** change:
 var found = dict.TryGetValue("CIA", out var _);
 if (found)
 {
-	Console.WriteLine($"The spy exists!");
+  Console.WriteLine($"The spy exists!");
 }
 ```
 
