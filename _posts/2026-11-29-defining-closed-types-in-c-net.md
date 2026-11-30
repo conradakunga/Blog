@@ -9,7 +9,7 @@ categories:
 
 Whenever you use [inheritance](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/inheritance) in your code, you are opening yourself up for some very **subtle problems** downstream.
 
-Take this type:
+Take this `type`:
 
 ```c#
 public abstract record Agent
@@ -77,12 +77,12 @@ Console.WriteLine(greeting);
 
 This presupposes that the `Agent` hierarchy is fixed.
 
-If we add this to our `type` system in the main Program:
+If we add this to our `type` system in the main `Program`:
 
 ```c#
 public record SpecialistAgent : Agent
 {
-	public required string Speciality { get; init; }
+  public required string Speciality { get; init; }
 }
 ```
 
@@ -122,11 +122,11 @@ It will **STILL** print the following:
 
 ![openAgent](../images/2026/11/openAgent.png)
 
-This is because the `switch` statement is **not exhaustive** as the compiler cannot guarantee this.
+This is because the `switch` statement is **not exhaustive** as the compiler **cannot guarantee** this.
 
 The solution to this is the [closed](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/closed) modifier.
 
-We mark our base class as follows:
+We mark our **base** `class` as follows:
 
 ```c#
 public closed record Agent
@@ -136,7 +136,7 @@ public closed record Agent
 }
 ```
 
-If we now try and derive from `Agent` in a class that is in the main `Program` (not the same [Assembly](https://learn.microsoft.com/en-us/dotnet/standard/assembly/) as `Agent`) we get a compiler **warning**:
+If we now try and derive from `Agent` in a `class` that is in the main `Program` (not the same [Assembly](https://learn.microsoft.com/en-us/dotnet/standard/assembly/) as `Agent`) we get a compiler **warning**:
 
 ```plaintext
  ClosedProgram net11.0 failed with 1 error(s) (0.2s)
