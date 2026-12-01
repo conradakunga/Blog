@@ -13,14 +13,14 @@ Ever wonder how old your favourite language is? You might be surprised!
 
 Here are their ages as of 2025
 
-  * [JavaScript](https://en.wikipedia.org/wiki/JavaScript) is 37, and so is [Java](https://en.wikipedia.org/wiki/Java_(programming_language))
-  * [PHP](https://en.wikipedia.org/wiki/PHP) is 38
-  * [Ruby](https://en.wikipedia.org/wiki/Ruby_(programming_language)) is 39
-  * [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) is 42
-  * [Perl](https://en.wikipedia.org/wiki/F_Sharp_(programming_language)) is 43
-  * [Erlang](https://en.wikipedia.org/wiki/Erlang_(programming_language)) is 45
-  * [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)#Versions) is 30
-  * [F#](https://en.wikipedia.org/wiki/F_Sharp_(programming_language)) is at 27
-  * [Elixir](https://en.wikipedia.org/wiki/Elixir_(programming_language)) is 21
+  * [JavaScript](https://en.wikipedia.org/wiki/JavaScript) is 31, and so is [Java](https://en.wikipedia.org/wiki/Java_(programming_language))
+  * [PHP](https://en.wikipedia.org/wiki/PHP) is 33
+  * [Ruby](https://en.wikipedia.org/wiki/Ruby_(programming_language)) is 31
+  * [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) is 35
+  * [Perl](https://en.wikipedia.org/wiki/Perl) is 39
+  * [Erlang](https://en.wikipedia.org/wiki/Erlang_(programming_language)) is 40
+  * [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)#Versions) is 26
+  * [F#](https://en.wikipedia.org/wiki/F_Sharp_(programming_language)) is 21
+  * [Elixir](https://en.wikipedia.org/wiki/Elixir_(programming_language)) is 14
 
 Happy hacking!
