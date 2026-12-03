@@ -101,6 +101,6 @@ And returns what we expect:
 
 **We can develop our own `MapQuery` method to implement the missing extension.**
 
-The code is in my GitHub.
+The code is in my [GitHub](https://github.com/conradakunga/BlogCode/tree/master/2026-12-01%20-%20QueryExtensions).
 
 Happy hacking!
