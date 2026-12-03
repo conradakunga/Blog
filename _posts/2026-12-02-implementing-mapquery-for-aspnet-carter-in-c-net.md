@@ -74,6 +74,6 @@ And return the expected results:
 
 **You can add support to *Carter* for `HTTP Query` via an extension method.**
 
-The code is in my GitHub.
+The code is in my [GitHub](https://github.com/conradakunga/BlogCode/tree/master/2026-12-02%20-%20QueryCarterAPI).
 
 Happy hacking!
