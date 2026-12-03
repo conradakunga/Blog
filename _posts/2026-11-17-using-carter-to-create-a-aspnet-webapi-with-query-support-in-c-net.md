@@ -6,6 +6,7 @@ categories:
     - C#
     - .NET
     - ASP.NET
+    
 ---
 
 In our previous post, "[Creating A Web API Method That Supports QUERY In C# & .NET]({% post_url 2026-11-15-creating-a-web-api-method-that-supports-query-in-c-net %})", we looked at how to build a [minimal API](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/minimal-apis?view=aspnetcore-10.0) that can process a [HTTP QUERY](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods/QUERY) request,
