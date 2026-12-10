@@ -17,6 +17,10 @@ As a reminder, the **default** value prints like this:
 
 We can, of course, **split** and **sort** it to **display every line separately** like this:
 
+```powershell
+env:Path -split ';' | Sort-Object
+```
+
 ![pathSorted](../images/2026/12/pathSorted.png)
 
 But it is still **tedious** if you are looking for something in particular.
@@ -25,7 +29,7 @@ You can, however, **search**.
 
 Take, for example, the scenario where I want to see every path containing `Python`
 
-```c#
+```powershell
 $env:Path -split ';' | sort | ? { $_ -match 'Python' }
 ```
 
