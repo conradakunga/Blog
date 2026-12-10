@@ -13,7 +13,7 @@ You can typically view it from the **System Properties** Applet:
 
 ![systemProperties](../images/2026/12/systemProperties.png)
 
-From here, we can view the Environment Variables.
+From here, we can view the **Environment Variables**.
 
 ![userPathEnvironment](../images/2026/12/userPathEnvironment.png)
 
