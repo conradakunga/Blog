@@ -1,6 +1,6 @@
 ---
 layout: post
-title: TapRoom - A TUI For Homebrew
+title: TapRoom - A TUI for Homebrew
 date: 2026-12-03 20:47:46 +0300
 categories:
     - Tools
@@ -20,7 +20,7 @@ On [Linux](https://www.linux.com/what-is-linux/), this is usually the package ma
 
 - [apt](https://en.wikipedia.org/wiki/APT_(software)) for [Debian](https://www.debian.org/) and its children, like [Ubuntu](https://ubuntu.com/)
 - [zypper](https://documentation.suse.com/smart/systems-management/html/concept-zypper/index.html) for [SUSE](https://www.suse.com/)
-- [rpm](https://en.wikipedia.org/wiki/RPM_Package_Manager) for [RedHat](https://www.redhat.com/en)
+- [rpm](https://en.wikipedia.org/wiki/RPM_Package_Manager) for [Red Hat](https://www.redhat.com/en)
 - [apk](https://wiki.alpinelinux.org/wiki/Alpine_Package_Keeper_(APK)) for [Alpine](https://alpinelinux.org/)
 
 Package managers are generally [terminal](https://en.wikipedia.org/wiki/Computer_terminal) applications.
@@ -68,7 +68,7 @@ You can display what you have **currently installed** by pressing `i` to invoke 
 2. Listing of all the **installed** packages
 3. **Details** of the **selected** package
 
-Over and above **viewing** the installed software, you can do convenient things like **updating all the installed packages**, with the `U` key.
+Over and above **viewing** the installed software, you can do convenient things like **updating all the installed packages** with the `U` key.
 
 ![taproomUpdate](../images/2026/12/taproomUpdate.png)
 
