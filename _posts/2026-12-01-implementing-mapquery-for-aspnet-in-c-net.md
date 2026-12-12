@@ -1,12 +1,14 @@
 ---
 layout: post
-title: Implementing MapQuery For ASP.NET in C# & .NET
+title: Implementing MapQuery for ASP.NET in C# & .NET
 date: 2026-12-01 05:15:41 +0300
 categories:
     - C#
     - ASP.NET
     - .NET
 ---
+
+This post is part of the [2026 C# Advent calendar](https://csadvent.christmas/): two C# posts a day, December 1–25.
 
 In a previous post, "[Creating A Web API Method That Supports QUERY in C# & .NET]({% post_url 2026-11-15-creating-a-web-api-method-that-supports-query-in-c-net %})", we looked at how to add [HTTP QUERY](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods/QUERY) support to an ASP.NET web API.
 
