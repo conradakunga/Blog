@@ -102,6 +102,6 @@ We can even **drill down** to see the details.
 
 **`TypedResults` allow you to use method signatures to generate documentation for multiple return types for the same endpoint.**
 
-The code is in my GitHub.
+The code is in my [GitHub](https://github.com/conradakunga/BlogCode/tree/master/2026-12-09%20-%20ApiResults).
 
 Happy hacking!
