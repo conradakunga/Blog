@@ -88,7 +88,7 @@ If we run it a couple of times, we should get **one of each**:
 
 ![notFoundResponse](../images/2026/12/notFoundResponse.png)
 
-![notFoundResponse](../images/2026/12/notFoundResponse.png)
+![notFoundResponse](../images/2026/12/foundResponse.png)
 
 If we now visit our `scalar` endpoint, we should see the following;
 
