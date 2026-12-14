@@ -25,6 +25,8 @@ app.MapGet("/Typed", () => TypedResults.Ok(GetPerson()));
 
 ![typedResult](../images/2026/12/typedResult.png)
 
+`GetPerson()` is a simple method that uses the [Bogus](https://github.com/bchavez/bogus) library to generate sample data.
+
 It looks like they are **interchangeable**.
 
 Or are they?
