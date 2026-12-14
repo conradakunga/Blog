@@ -152,6 +152,6 @@ The difference here is that the `Results` object has type information for the ge
 
 **Prefer `TypedResults` over `Results` for MinimalAPIs if you need comprehensive OpenAPI documentation to be generated.**
 
-The code is in my GitHub.
+The code is in my [GitHub](https://github.com/conradakunga/BlogCode/tree/master/2026-12-08%20-%20ApiResults).
 
 Happy hacking!
