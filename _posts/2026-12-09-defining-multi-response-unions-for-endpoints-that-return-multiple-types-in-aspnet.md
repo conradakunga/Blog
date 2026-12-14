@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Defining Multi-Response Unions In ASP.NET
+title: Defining Multi-Response Unions For Endpoints That Return Multiple Types In ASP.NET
 date: 2026-12-09 20:40:09 +0300
 categories:
     - C#
