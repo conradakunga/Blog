@@ -82,6 +82,8 @@ app.MapGet("/Typed", Results<Ok<Person>, NotFound> () =>
 }
 ```
 
+We are saying that the endpoint either returns a Person with status [HTTP OK](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/200) or a `NotFound`.
+
 If we run it a couple of times, we should get **one of each**:
 
 ![notFoundResponse](../images/2026/12/notFoundResponse.png)
