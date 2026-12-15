@@ -6,7 +6,6 @@ categories:
     - C#
     - .NET
     - Linux
-    - Alpine Linux
 ---
 
 One pain point when developing in most programming languages is dealing with **different toolchain versions**.
@@ -60,7 +59,9 @@ The benefits of these tools are
 
 .NET now has one of its own - [dotnetup](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnetup/).
 
-I'll demonstrate the setup on a new [Ubuntu](https://ubuntu.com/) [Docker](https://www.docker.com/) container.
+I'll demonstrate the setup on Linux using a new [Ubuntu](https://ubuntu.com/) [Docker](https://www.docker.com/) container.
+
+For macOS and Windows, the setup instructions are [here](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnetup/getting-started).
 
 ```bash
 docker run -d ubuntu
