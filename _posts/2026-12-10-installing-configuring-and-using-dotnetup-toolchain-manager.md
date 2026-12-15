@@ -64,7 +64,7 @@ I'll demonstrate the setup on Linux using a new [Ubuntu](https://ubuntu.com/) [D
 For [macOS](https://www.apple.com/os/macos/) and [Windows](https://www.microsoft.com/en-us/windows), the setup instructions are [here](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnetup/getting-started).
 
 ```bash
-docker run -d ubuntu
+docker run -d --name ubuntu ubuntu:latest sleep infinity
 ```
 
 Installation is through a **setup script**.
