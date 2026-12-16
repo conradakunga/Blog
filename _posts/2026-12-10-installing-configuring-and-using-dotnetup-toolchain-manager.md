@@ -6,6 +6,7 @@ categories:
     - C#
     - .NET
     - Linux
+    - Ubuntu
 ---
 
 One pain point when developing in most programming languages is dealing with **different toolchain versions**.
