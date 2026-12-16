@@ -76,14 +76,13 @@ curl -fsSL https://aka.ms/dotnetup/get-dotnetup.sh | bash
 
 ![apkdotNetUp](../images/2026/12/apkdotNetUp.png)
 
-Then we update the session, as well as future sessions:
+Then we update the **session** as follows:
 
 ```bash
 export PATH="/root/.dotnetup:$PATH"
-echo 'export PATH="/root/.dotnetup:$PATH"' >> ~/.bashrc
 ```
 
-Next, we initialize the tool:
+Next, we **initialize** the tool:
 
 ```c#
 dotnetup init
@@ -101,7 +100,7 @@ dotnetup init --shell bash
 
 ![dotnetupInitShell](../images/2026/12/dotnetupInitShell.png)
 
-Next, we add the path where the managed installs are kept to our path.
+Next, we add the **path where the managed installs are kept** to our `$PATH`.
 
 This we get from the output above - `/root/.local/share/dotnetup/dotnet`
 
