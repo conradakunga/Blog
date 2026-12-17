@@ -1,13 +1,13 @@
 ---
 layout: post
-title: What Is The Difference Between Result.OK and TypedResult.OK In ASP.NET
+title: What Is the Difference Between Result.OK and TypedResult.OK In ASP.NET
 date: 2026-12-08 19:30:29 +0300
 categories:
     - C#
     - ASP.NET
 ---
 
-When writing a **web application**, on ASP.NET  be it a traditional **web app** or an **API**, you generally use the [Results](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.http.results?view=aspnetcore-11.0) object to output your content.
+When writing a **web application** in ASP.NET  be it a traditional **web app** or an **API**, you generally use the [Results](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.http.results?view=aspnetcore-11.0) object to output your content.
 
 For example:
 
@@ -29,7 +29,7 @@ app.MapGet("/Typed", () => TypedResults.Ok(GetPerson()));
 
 It looks like they are **interchangeable**.
 
-Or are they?
+**Or are they**?
 
 They are **not**.
 
@@ -146,11 +146,11 @@ You can click **Show Schema** to view information on the same:
 
 ![typedWithSchema](../images/2026/12/typedWithSchema.png)
 
-The difference here is that the `Results` object has type information for the generic [IResult](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.http.iresult?view=aspnetcore-11.0), where as `TypedResult` uses the **concrete type** it is passed to.
+The difference here is that the `Results` object has type information for the generic [IResult](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.http.iresult?view=aspnetcore-11.0), whereas `TypedResult` uses the **concrete type** it is passed to.
 
 ### TLDR
 
-**Prefer `TypedResults` over `Results` for MinimalAPIs if you need comprehensive OpenAPI documentation to be generated.**
+**Prefer `TypedResults` over `Results` for Minimal APIs if you need comprehensive OpenAPI documentation to be generated.**
 
 The code is in my [GitHub](https://github.com/conradakunga/BlogCode/tree/master/2026-12-08%20-%20ApiResults).
 
