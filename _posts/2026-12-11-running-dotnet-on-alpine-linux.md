@@ -9,13 +9,13 @@ categories:
     - Alpine
 ---
 
-In our previous post, "[Installing, Configuring and Using dotnetup Toolchain Manager]({% post_url 2026-12-10-installing-configuring-and-using-dotnetup-toolchain-manager %})", we looked how to setup [dotnetup](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnetup/), the .[NET](https://dotnet.microsoft.com/en-us/) toolchain manager.
+In our previous post, "[Installing, Configuring and Using dotnetup Toolchain Manager]({% post_url 2026-12-10-installing-configuring-and-using-dotnetup-toolchain-manager %})", we looked at how to set up [dotnetup](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnetup/), the .[NET](https://dotnet.microsoft.com/en-us/) toolchain manager.
 
 There, we used [Ubuntu](https://ubuntu.com/).
 
-In this post we will look at the same for [Alpine Linux](https://alpinelinux.org/), a much **smaller** footprint distribution.
+In this post, we will look at the same for [Alpine Linux](https://alpinelinux.org/), a much **smaller** footprint distribution.
 
-The **Ubuntu** image, as of the time of writing this is follows:
+The **Ubuntu** image, as of the time of writing, is as follows:
 
 ![ubuntuImage](../images/2026/12/ubuntuImage.png)
 
@@ -23,7 +23,7 @@ Whereas **Alpine** is as follows:
 
 ![alpineImage](../images/2026/12/alpineImage.png)
 
-That is quite a size difference; `121` MB vs 87 MB.
+That is quite a size difference: `121` MB vs `87` MB.
 
 For this, we will use [Docker](https://www.docker.com/).
 
@@ -102,7 +102,7 @@ dotnetup init --shell bash
 
 Next, we add the **path where the managed installs are kept** to our `$PATH`.
 
-This we get from the output above - `/root/.local/share/dotnetup/dotnet`
+We get this from the output above:`/root/.local/share/dotnetup/dotnet`
 
 ```c#
 export PATH="export PATH="/root/.local/share/dotnetup/dotnet:$PATH"
