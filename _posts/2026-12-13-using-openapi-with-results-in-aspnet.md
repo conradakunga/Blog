@@ -70,6 +70,6 @@ Here we can see that a description of the return `type` has been produced.
 
 **Use the `Produces` method to annotate API endpoints for `OpenAPI`**
 
-The code is in my GitHub.
+The code is in my [GitHub](https://github.com/conradakunga/BlogCode/commit/2510ab2ba8b7364658d6e32530c838e87fc4d869).
 
 Happy hacking!
