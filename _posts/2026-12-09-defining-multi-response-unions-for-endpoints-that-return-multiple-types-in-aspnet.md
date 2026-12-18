@@ -5,6 +5,7 @@ date: 2026-12-09 20:40:09 +0300
 categories:
     - C#
     - ASP.NET
+    - OpenAPI
 ---
 
 In our previous post, "[What Is The Difference Between Result.OK and TypedResult.OK In ASP.NET]({% post_url 2026-12-08-what-is-the-difference-between-resultok-and-typedresultok-in-aspnet %})", we looked at how to used [TypedResults](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.http.typedresults?view=aspnetcore-11.0) to enrich [OpenAPI](https://openapis.org/) discovery.

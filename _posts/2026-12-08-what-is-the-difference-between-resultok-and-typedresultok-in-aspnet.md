@@ -5,6 +5,7 @@ date: 2026-12-08 19:30:29 +0300
 categories:
     - C#
     - ASP.NET
+    - OpenAPI
 ---
 
 When writing a **web application** in [ASP.NET](https://dotnet.microsoft.com/en-us/apps/aspnet)  be it a traditional **web app** or an **API**, you generally use the [Results](https://learn.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.http.results?view=aspnetcore-11.0) object to output your content.
