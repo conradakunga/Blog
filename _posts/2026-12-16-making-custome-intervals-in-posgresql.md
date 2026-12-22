@@ -6,7 +6,7 @@ categories:
     - PostgreSQL
 ---
 
-In our previous post, "[Using Intervals in PostgreSQL]({% post_url 2026-12-15-using-intervals-in-postgresql %})", we looked at how to create intervals in [PostgreSQL](https://www.postgresql.org/).
+In our previous post, "[Using Intervals in PostgreSQL]({% post_url 2026-12-15-using-intervals-in-postgresql %})", we looked at how to create **intervals** in [PostgreSQL](https://www.postgresql.org/).
 
 We saw that we could use the `make_interval` function to specify **what we need**.
 
