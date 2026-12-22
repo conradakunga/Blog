@@ -62,6 +62,12 @@ SELECT DATE_ADD('2026-03-30', INTERVAL  -1 MONTH) as Date
 
 ![dateAddMYSQL](../images/2026/12/dateAddMYSQL.png)
 
+There is an obvious caveat to this: there will be multiple dates that give you the same value for "a month ago". In this case:
+
+- `29th` March (for leap years)
+- `30th` March
+- `31st` March
+
 ### TLDR
 
 **In many databases, "a month ago" is defined as the *latest valid date you can represent* when moving the current month backwards.**
