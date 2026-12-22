@@ -34,7 +34,7 @@ select date_add('14 dec 2026','1 month') as Date
 
 Or a **day**:
 
-```c#
+```sql
 select date_add('14 dec 2026','1 day') as Date
 ```
 
@@ -88,7 +88,7 @@ The date now comes back as `BC`.
 
 `PostgreSQL` is flexible enough to allow you to specify the interval in **grammatically correct plurals**. So this will also work:
 
-```c#
+```sql
 select date_add('14 dec 2026','-3 millennia') as Date
 ```
 
