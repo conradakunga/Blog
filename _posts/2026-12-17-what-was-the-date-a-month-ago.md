@@ -3,7 +3,9 @@ layout: post
 title: What Was the Date A Month Ago?
 date: 2026-12-17 14:18:42 +0300
 categories:
-    - SQL
+    - PostgreSQL
+    - SQL Server
+    - MySQL
 ---
 
 **What was the date a month ago today?**
