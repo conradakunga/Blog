@@ -27,7 +27,7 @@ Console.WriteLine(new DateTime(2026,3,31).AddMonths(1));
 
 Running this will print the following:
 
-![dateLogicC](../images/2026/12/dateLogicC#.png)
+![dateLogicC](../images/2026/12/dateLogicC.png)
 
 Here, we can see that **the same logic holds**.
 
